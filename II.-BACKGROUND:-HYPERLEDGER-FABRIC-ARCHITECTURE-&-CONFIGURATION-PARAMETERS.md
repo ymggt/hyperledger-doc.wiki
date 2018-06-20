@@ -7,12 +7,12 @@ It supports an application specifiable trust model for transaction validation an
 A Fabric network consists of different types of entities, peer nodes, ordering service nodes and clients, belonging to different organizations. Each of these has an identity on the network which is provided by a Membership Service Provider (MSP) [9], typically associated with an organization. All entities in the network have visibility to identities of all organizations and can verify them.
 
 # A. Key Components in Fabric
-Peer. A peer node executes the chaincode, which imple- ments a user smart-contract, and maintains the ledger in a file
-2Source code is available in https://github.com/thakkarparth007/fabric
+Peer. A peer node executes the chaincode, which imple- ments a user smart-contract, and maintains the ledger in a file system
+_Source code is available in https://github.com/thakkarparth007/fabric_
 
 Fig. 1. Transaction flow.
 
-system. The chaincode is allowed access to the shared state  by well-defined ledger APIs. A peer is further segregated as an endorsing peer, one which has the chaincode logic and executes it to endorse a transaction or  a  committing  peer, one which does not hold the chaincode logic. Irrespective of this differentiation, both types of peer maintain the ledger. Additionally, both peers maintain the current state as StateDB in a key-value store such that chaincode can query or modify the state using the database query language.
+The chaincode is allowed access to the shared state  by well-defined ledger APIs. A peer is further segregated as an endorsing peer, one which has the chaincode logic and executes it to endorse a transaction or  a  committing  peer, one which does not hold the chaincode logic. Irrespective of this differentiation, both types of peer maintain the ledger. Additionally, both peers maintain the current state as StateDB in a key-value store such that chaincode can query or modify the state using the database query language.
 
 Endorsement Policies. Chaincodes are written in general- purpose languages that execute on untrusted peers in the net- work. This poses multiple problems, one of non-deterministic execution and the other of trusting the results from any given peer. The endorsement policy addresses these two concerns, by specifying as part of an endorsement policy, the set of peers that need to simulate the transaction and endorse or digitally sign the execution results. Endorsement policies3 are specified as boolean expressions over network principals identities. A principal here is a member of a specific organization.
 
