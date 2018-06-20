@@ -1,4 +1,3 @@
-I.	INTRODUCTION
 Blockchain technologies initially gained popularity as they were seen as a way to get rid of the intermediary and decentral- ize the system. Since then, blockchain has witnessed a growing interest from different domains and use cases. A blockchain  is a shared, distributed ledger that records transactions and is maintained by multiple nodes in the network where nodes do not trust each other. Each node holds the identical copy of   the ledger which is usually represented as a chain of blocks, with each block being a logical sequence of transactions.  Each block encloses the hash of its immediate previous block, thereby guaranteeing the immutability of ledger.
 Blockchain is often hailed as a new breed of database systems, in essence being a distributed transaction processing system where the nodes are not trusted and the system needs to achieve Byzantine fault tolerance [18]. Blockchain provides
 *Work done as part of undergraduate internship at IBM
