@@ -1,0 +1,4 @@
+The two primary goals of our work are:
+1) Performance Benchmarking. To conduct an in-depth study of Fabric core components and benchmark Fabric per- formance for common usage patterns. We aim to study the throughput and latency characteristics of the system when varying the configuration of parameters listed II-C to under- stand the relationship between the performance metrics and parameters. Based on our observations, we aim to derive and present a few high-level guidelines, which would be valuable to developers and deployment engineers.
+
+2) Optimization. To identify bottlenecks using code-level instrumentation and to draw out action items to improve the overall performance of Fabric. On identifying bottlenecks, our goal is to introduce and implement optimizations to alleviate these bottlenecks.
