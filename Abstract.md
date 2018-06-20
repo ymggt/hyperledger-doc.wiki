@@ -28,4 +28,4 @@ Further, we enhanced and measured the effect of an existing bulk read/write opti
 > 또한, 우리는 state 검증 및 commit단계 중 CouchDB에 대한 기존 대량 읽기 / 쓰기 최적화의 효과를 향상시키고 측정했습니다..(2.5배 향상)
 
 By combining all three optimizations, we improved the overall throughput by 16× (i.e., from 140 tps to 2250 tps).
-> 세 가지 최적화를 모두 결합하여 전체 처리량을 16 배 향상 시켰습니다
+> 세 가지 최적화를 모두 결합하여 전체 처리량을 16 배 향상 시켰습니다(140tps -> 2250 tps)
