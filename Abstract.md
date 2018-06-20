@@ -1,7 +1,7 @@
 # Abstract
 
 The rise in popularity of permissioned blockchain platforms in recent time is significant.
-최근에 허가형 블록 체인 플랫폼의 인기가 높아지고 있습니다
+> 최근에 허가형 블록 체인 플랫폼의 인기가 높아지고 있습니다
 
 Hyperledger  Fabric  is one such permissioned blockchain platform and one of the Hyperledger projects hosted by the  Linux  Foundation  [13].
 Hyperledger Fabric은 허가형  블록 체인 플랫폼 중 하나이며 Linux Foundation에서 주관하는 Hyperledger 프로젝트 중 하나입니다  
