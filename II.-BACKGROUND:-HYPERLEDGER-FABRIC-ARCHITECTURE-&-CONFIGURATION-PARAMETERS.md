@@ -6,7 +6,7 @@ It supports an application specifiable trust model for transaction validation an
 
 A Fabric network consists of different types of entities, peer nodes, ordering service nodes and clients, belonging to different organizations. Each of these has an identity on the network which is provided by a Membership Service Provider (MSP) [9], typically associated with an organization. All entities in the network have visibility to identities of all organizations and can verify them.
 
-* A. Key Components in Fabric
+# A. Key Components in Fabric
 Peer. A peer node executes the chaincode, which imple- ments a user smart-contract, and maintains the ledger in a file
 2Source code is available in https://github.com/thakkarparth007/fabric
 
