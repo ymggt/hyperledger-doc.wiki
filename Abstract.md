@@ -22,7 +22,7 @@ In the second phase, we focus on optimizing Hyperledger Fabric v1.0 based on our
 > 두번째는, 우리는 성능 임계치 및 그 지점을 파악하고 Hyperledger Fabric v1.0을 최적화하는 데 중점을 둡니다 
 
 We introduced and studied various simple optimizations such as aggressive caching for endorsement policy verification in the cryptography component (3ximprovement in the performance) and parallelizing endorsement policy verification (7ximprovement). 
-> 우리는 암/복호화 구성요소의 endorsement policy 확인을 위한 적극적인 Caching을 이용(3배 향상)과 병렬 endorsement policy 확인(7배 향상)등과 같은 다양한 간단한 최적화를 도입하고 연구했습니다.
+> 우리는 암/복호화 구성요소에서의 endorsement policy 검증에 대한 적극적인 Caching(3배 향상) 및 병렬 endorsement policy 검증 (7배 향상)등과 같은 다양한 간단한 최적화를 도입하고 연구했습니다.
 
 Further, we enhanced and measured the effect of an existing bulk read/write optimization for CouchDB during state validation & commit phase (2.5x improvement). 
 > 또한, 우리는 state 검증 및 commit단계 중 CouchDB에 대한 기존 대량 읽기 / 쓰기 최적화의 효과를 향상시키고 측정했습니다..(2.5배 향상)
